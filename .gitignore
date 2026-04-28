@@ -121,3 +121,6 @@ data/
 # Temporary/cache files
 .cache/
 *.cache
+
+*.jsonl
+*.csv
